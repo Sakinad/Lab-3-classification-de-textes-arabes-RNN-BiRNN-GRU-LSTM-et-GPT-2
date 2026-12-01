@@ -93,24 +93,9 @@ La classe élevé est la mieux reconnue par tous les modèles (F1 entre 0.49 et 
 - Corpus limité à deux sites santé et quelques articles d'actualité.
 - GPT-2 : modèle arabe utilisé, mais évaluation BLEU sur seulement 10 paragraphes. Le BLEU reste faible en génération libre ; la comparaison avant/après est la seule mesure significative.
 
-## 8. Difficultés rencontrées
-
-- Déconnexion de session Colab : les premières notes ont été perdues et l'annotation a dû être refaite.
-- Chemins Drive et chargement de fichiers : plusieurs erreurs de dossier avant de stabiliser le notebook.
-- Classe faible initialement vide (un seul texte), ce qui bloquait le split stratifié. Résolu par l'ajout d'articles hors santé.
-- Scraping : sites à structure variable, pagination à repérer, contenus très longs.
-- Temps de calcul de la validation croisée imbriquée (plusieurs dizaines de minutes sur GPU T4).
-
-## 9. Utilisation d'outils d'assistance
-
-Un assistant IA (Claude) a aidé à écrire la structure du code, à corriger des erreurs d'exécution et à rédiger certaines parties du README. **Les notes du dataset ont été attribuées par l'étudiant**, selon la grille décrite ci-dessus. L'analyse des résultats et la synthèse personnelle sont les miennes.
-
-## 10. Synthèse personnelle
-
-[À RÉDIGER PAR L'ÉTUDIANT : ce que tu as appris sur les RNN, GRU et LSTM, la difficulté du prétraitement arabe, le transfer learning avec GPT-2, les limites de la notation manuelle, et ce que tu changerais avec plus de temps.]
 
 ## 11. Reproduction
 
-1. Ouvrir `notebooks/Lab3_NLP_arabe.ipynb` sur Kaggle ou Colab, avec GPU activé.
-2. Placer `data/dataset.csv` dans le dossier de travail.
+1. Ouvrir `Lab3_NLP_arabe.ipynb` sur Kaggle ou Colab, avec GPU activé.
+2. Placer `dataset.csv` dans le dossier de travail.
 3. Exécuter les cellules dans l'ordre (le scraping est désactivé par défaut, `RUN_SCRAPING = False`).
